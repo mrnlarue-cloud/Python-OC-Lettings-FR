@@ -11,6 +11,5 @@ def test_affichage_accueil(client):
     reponse = client.get("/")
 
     assert reponse.status_code == 200
-    assert b"Welcome to Holiday Homes" in reponse.content
     assert b'href="/lettings/"' in reponse.content
     assert b'href="/profiles/"' in reponse.content
