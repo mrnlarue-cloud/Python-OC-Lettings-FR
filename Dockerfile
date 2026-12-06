@@ -16,7 +16,7 @@ COPY requirements.txt .
 # ==================================================
 # INSTALLATION AUTOMATIQUE DES DEPENDANCES
 # ==================================================
-RUN pip install --timeout 86400 --retries 10 -r requirements.txt
+RUN pip install --timeout 120 --retries 3 -r requirements.txt
 
 # ==================================================
 # COPIE DU CODE DE L'APPLICATION
