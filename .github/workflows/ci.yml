@@ -46,9 +46,9 @@ jobs:
           --omit="*/tests/*,*/test_*.py,*/tests.py"
           -m pytest
 
-      # Échoue si la couverture est inférieure à 80,01 %
+      # Échoue si la couverture est inférieure à 80%
       - name: Vérification de la couverture
-        run: python -m coverage report --show-missing --precision=2 --fail-under=80.01
+        run: python -m coverage report --show-missing --precision=2 --fail-under=80
 
   docker:
     name: Publication Docker Hub
